@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+:root {
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-editorial: 'Instrument Serif', Georgia, serif;
+  --font-kinetic: 'Syne', sans-serif;
+  --font-condensed: 'Bebas Neue', Impact, sans-serif;
+  --font-handwritten: 'Caveat', cursive;
+  --font-sans: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #000000;
+    color: #ffffff;
+    scroll-behavior: smooth;
+    overscroll-behavior: none;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+.font-serif-poetic {
+  font-family: var(--font-serif);
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.font-kinetic {
+  font-family: var(--font-kinetic);
+}
+
+.font-condensed {
+  font-family: var(--font-condensed);
+}
+
+.font-handwritten {
+  font-family: var(--font-handwritten);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+/* Subtle paper grain & ruled notebook surface for Handwritten Memories */
+.reverie-paper-card {
+  background-color: #f3ede2;
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 31px,
+      rgba(60, 74, 96, 0.13) 31px,
+      rgba(60, 74, 96, 0.13) 32px
+    ),
+    radial-gradient(ellipse at 20% 20%, rgba(255, 255, 255, 0.55), transparent 65%),
+    radial-gradient(ellipse at 85% 85%, rgba(168, 146, 118, 0.22), transparent 60%);
+}
+
+/* Subtle organic luminous flicker for Luminous Rain */
+@keyframes luminousFlicker {
+  0%, 100% {
+    opacity: 0.96;
+    filter: brightness(1);
+  }
+  23% {
+    opacity: 0.92;
+    filter: brightness(0.96);
+  }
+  47% {
+    opacity: 1;
+    filter: brightness(1.05);
+  }
+  71% {
+    opacity: 0.9;
+    filter: brightness(0.95);
+  }
+  84% {
+    opacity: 0.98;
+    filter: brightness(1.02);
+  }
+}
+
+.animate-luminous-flicker {
+  animation: luminousFlicker 5.4s ease-in-out infinite;
+}
+
+@keyframes slowDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(1.5%, -1.5%, 0) scale(1.03);
+  }
+}
+
+.animate-slow-drift {
+  animation: slowDrift 18s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-luminous-flicker,
+  .animate-slow-drift {
+    animation: none !important;
+  }
+}
+
+/* Hide scrollbars cleanly for horizontal filter ribbons */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Crisp white range slider for volume & mini-player scrubbing */
+input[type='range'].reverie-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range'].reverie-slider::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+input[type='range'].reverie-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 11px;
+  width: 11px;
+  border-radius: 9999px;
+  background: #ffffff;
+  margin-top: -4px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.65);
+  transition: transform 0.15s ease;
+}
+
+input[type='range'].reverie-slider:hover::-webkit-slider-thumb {
+  transform: scale(1.2);
+}
