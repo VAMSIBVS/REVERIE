@@ -1,109 +1,159 @@
-# REVERIE — Moon Wave
+# REVERIE — Moon Wave 🌙
 
-> *Find your feeling. Lose yourself in the music.*
+### Find your feeling. Lose yourself in the music.
 
-**REVERIE (Moon Wave)** is an audiovisual music player and cinematic lyric visualizer built with React, TypeScript, Vite, Tailwind CSS, Framer Motion, WebGL2, and the Web Audio API. Every track in the archive opens into its own living atmosphere with frame-accurate lyric synchronization, beat-reactive visuals, and bespoke song-specific visual worlds.
+**REVERIE** is an immersive audiovisual music experience where songs become worlds, lyrics become motion, and sound transforms into atmosphere.
 
----
+Every track opens into its own cinematic universe, featuring custom-designed visual environments, synchronized lyric animations, reactive backgrounds and dynamic sound-driven experiences.
 
-## Highlights
+This isn't just a music player. It's a personal universe built around the way music makes you feel.
 
-- **23-Track Auto-Discovered Local Library**
-  - Custom Vite plugin (`vite-plugin-reverie-library.ts`) automatically scans `songs,lyrics,coverpghoto/` for audio, cover art, and lyrics, plus `photos/` for scenic backdrops.
-  - Browse via **Library**, **Explore** (artist filters, mood tags, and *Surprise Me* shuffle), and **Collections** (emotional mood collections, favourites, and custom persistent playlists).
-  - Interactive **Featured Experience**, **Recently Added** carousel, and **Mood of the Moment** strip.
-- **22+ Exclusive Song-Specific Lyric Worlds**
-  - Individually art-directed full-screen visual environments and lyric treatments tailored to each track (including *Memory Horizon* for *End Of Beginning*, *Unbroken Ash* for *The Last Stand*, and 21 dedicated worlds for Don Toliver, Travis Scott, Kanye West, Arctic Monkeys, Tame Impala, C418, Lena Raine, ORANGE RANGE, Reble, and Txmy).
-  - Full preservation of the core lyric treatment library (`AUTO`, `FLOATING_TYPE`, `TYPEWRITER_WHISPER`, `CINEMATIC_SUBTITLE`, `KINETIC_FLOW`, `POETIC_MINIMAL`, `NEON_ECHO`, and more) with live switching and sync calibration.
-- **Audio-Reactive & Beat-Synced Engine**
-  - Real-time Web Audio API FFT analysis (`AudioEngine.ts`, `AudioReactiveEngine.ts`) paired with precomputed beat grids (`src/data/songBeats.json`) and a `Beats: ON / OFF` toggle.
-  - Line- and word-level synchronized lyrics (`src/data/songs.json`, `LyricsSynchronizer.ts`) with optional translated subtitles (Hindi & Japanese) and an interactive tap-to-calibrate sync tool.
-- **Living Backgrounds & Sliced Waves**
-  - Time-of-day and season-aware **Atmosphere Engine** (Morning, Afternoon, Evening, Midnight × Winter, Monsoon, Summer, Autumn + Cosmic Drift nebula, Glitter Warp, Aurora Blur, Grain Mass).
-  - WebGL2 **Sliced Waves** interactive home background with a live **Customize** side drawer (colors, ribbons, spacing, perspective, curve, blur, glow, slices, grain, mouse interaction) and a top-right `Waves: ON / OFF` toggle.
-- **Tactile Web Audio UI Click Sounds**
-  - Synthesized zero-latency micro-interaction sounds (`SoundEffectsEngine.ts`) across buttons, switches, song cards, and sliders, toggleable inside the **Atmosphere** menu.
-- **Playback Controls & Personalization**
-  - Persistent bottom mini-player, full-screen cinematic stage, shuffle, single-track loop (`Loop Off` by default), favourites, saved lyric moments, custom playlists, and `Reduced Motion` support stored in `localStorage`.
+<p align="center">
+
+**[✦ EXPERIENCE REVERIE — VISIT THE WEBSITE](https://reverie-indol.vercel.app/)**
+
+</p>
 
 ---
 
-## Tech Stack
+## ✨ The Experience
 
-- **Frontend:** React 19, TypeScript 5.7, Vite 6
-- **Styling:** Tailwind CSS 4
-- **Motion & 3D / Shaders:** Framer Motion, GSAP, Three.js, custom WebGL2 & Canvas 2D shaders
-- **Icons:** Lucide React
-- **Audio:** HTML5 Audio + Web Audio API (`AnalyserNode` + procedural SFX synthesis)
+### 🎧 A Personal Music Universe
+Explore a growing collection of music through an elegant, immersive library.
+
+- 23-track automatically discovered local music archive.
+- Browse Library, Explore and Collections.
+- Artist filters, mood categories and Surprise Me shuffle.
+- Personal favourites and custom playlists.
+- Recently Added, Featured Experience and Mood of the Moment.
+- Curated collections built around emotions, memories and moods.
+
+### 🎬 Exclusive Cinematic Lyric Worlds
+
+Every song deserves its own visual identity.
+
+REVERIE features 22+ individually art-directed song-specific visual experiences, transforming music into cinematic environments.
+
+Some featured experiences include:
+
+- **Memory Horizon** — End Of Beginning
+- **Unbroken Ash** — The Last Stand
+- Dedicated visual worlds for Don Toliver, Travis Scott, Kanye West, Arctic Monkeys, Tame Impala, C418, Lena Raine, ORANGE RANGE, Reble and Txmy.
+
+Each visual experience is designed around the individual song's atmosphere, emotion and musical identity.
+
+The experience also includes a collection of reusable lyric treatments, including:
+
+- Floating Type
+- Typewriter Whisper
+- Cinematic Subtitle
+- Kinetic Flow
+- Poetic Minimal
+- Neon Echo
+
+Switch between treatments and calibrate lyric synchronization in real time.
+
+### 🌊 Living Backgrounds & Atmospheres
+
+The world behind the music is constantly evolving.
+
+REVERIE features a custom WebGL2 visual engine with:
+
+- Interactive Sliced Waves.
+- Cosmic Drift.
+- Glitter Warp.
+- Aurora Blur.
+- Grain Mass.
+- Morning, Afternoon, Evening and Midnight atmospheres.
+- Seasonal visual environments.
+- Interactive visual customization.
+
+Customize colours, ribbons, perspective, spacing, curves, blur, glow, grain and mouse interaction.
+
+### ⚡ Audio-Reactive Visual Engine
+
+Music should influence what you see.
+
+Using the Web Audio API and real-time frequency analysis, REVERIE transforms sound into visual motion.
+
+- Real-time FFT audio analysis.
+- Beat-reactive visual effects.
+- Precomputed beat grids.
+- Beat ON/OFF controls.
+- Dynamic visual intensity.
+- Frame-accurate lyric synchronization.
+
+### 📝 Synchronized Lyrics
+
+Lyrics are an essential part of the experience.
+
+- Line-level and word-level synchronization.
+- Interactive lyric timing calibration.
+- Hindi and Japanese translated subtitles.
+- Saved lyric moments.
+- Seamless synchronization with playback.
+
+### 🎵 A Complete Music Player
+
+A fully integrated playback experience featuring:
+
+- Persistent mini-player.
+- Full-screen cinematic player.
+- Shuffle and repeat controls.
+- Track favourites.
+- Custom playlists.
+- Volume controls.
+- Interactive lyrics.
+- Reduced Motion support.
+
+### 🔊 Tactile Audio Interactions
+
+Even small interactions are designed to feel responsive.
+
+REVERIE includes a custom synthesized sound-effects engine for buttons, switches, song cards and sliders, with optional sound controls.
 
 ---
 
-## Project Structure
+## 🛠️ Technology Behind REVERIE
 
-```text
-├── index.html
-├── vite.config.ts
-├── vite-plugin-reverie-library.ts   # Auto-discovers local songs, covers & scene photos
-├── photos/                          # Scenic backdrop photography
-├── songs,lyrics,coverpghoto/        # Local track folders (audio + cover + lyrics)
-├── scripts/                         # Audio & beat helper scripts
-└── src/
-    ├── App.tsx
-    ├── components/
-    │   ├── Atmosphere/              # Living skies, Cosmic Drift, Glitter Warp, Aurora, Popover
-    │   ├── CinematicPlayer/         # Full-screen player & floating MiniPlayerBar
-    │   ├── LyricsEngine/            # Active lyric renderer & translation subtitles
-    │   ├── LyricTreatments/         # Core treatments + exclusive/ song-specific worlds
-    │   ├── MusicLibrary/            # Library, Explore, Collections & Playlists UI
-    │   └── reactbits/               # SlicedWaves WebGL2 background, Customizer & SmoothCursor
-    ├── data/
-    │   ├── collections.ts           # Emotional mood collections
-    │   ├── localLibrary.ts          # Song metadata & verified timing loader
-    │   ├── songs.json               # Verified synced lyrics & translations
-    │   └── songBeats.json           # Precomputed beat timestamps
-    ├── engines/
-    │   ├── AtmosphereEngine.ts
-    │   ├── AudioEngine.ts
-    │   ├── AudioReactiveEngine.ts
-    │   ├── ExclusiveTreatmentRegistry.ts
-    │   ├── LyricsAnimationController.ts
-    │   ├── LyricsSynchronizer.ts
-    │   ├── PersonalizationEngine.ts
-    │   └── SoundEffectsEngine.ts
-    └── types/reverie.ts
-```
+| Category | Technology |
+|---|---|
+| Frontend | React 19, TypeScript 5.7, Vite 6 |
+| Styling | Tailwind CSS 4 |
+| Animation | Framer Motion, GSAP |
+| 3D & Graphics | Three.js, WebGL2, Canvas 2D |
+| Audio | Web Audio API |
+| Audio Analysis | AnalyserNode, FFT |
+| Icons | Lucide React |
 
 ---
 
-## Getting Started
+## 🌌 More Than a Music Player
 
-### Prerequisites
+REVERIE is built around a simple idea:
 
-- **Node.js** 18+ and **npm**
+Music is more than something you listen to. It's something you remember, experience and feel.
 
-### Install & Run Locally
+A song can take you back to a moment, remind you of someone, or make you feel something you cannot explain.
 
-```bash
-npm install
-npm run dev
-```
+REVERIE brings those emotions into a visual experience.
 
-Open the local Vite URL printed in your terminal (usually `http://localhost:5173`).
+Every song has a world.
 
-### Production Build
+Every world has a feeling.
 
-```bash
-npm run build
-npm run preview
-```
+And every feeling deserves to be experienced.
 
 ---
 
-## Adding Your Own Songs
+<p align="center">
 
-Create a new folder inside `songs,lyrics,coverpghoto/` containing:
-1. An audio file (`.mp3`, `.m4a`, `.wav`, `.ogg`, or `.flac`)
-2. An optional cover image (`.jpg`, `.jpeg`, `.png`, or `.webp`)
-3. Optional `.lrc` / `.txt` lyrics (or add verified timings to `src/data/songs.json`)
+### ✦ Step Into REVERIE
 
-Restart or reload the dev server — `vite-plugin-reverie-library.ts` automatically discovers and adds the track to your library.
+**Your music. Your memories. Your universe.**
+
+[**VISIT REVERIE →**](https://reverie-indol.vercel.app/)
+
+*Find your feeling. Lose yourself in the music.*
+
+</p>
